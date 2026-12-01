@@ -727,11 +727,11 @@
                 "id": 151619717,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2025,
+                "last_commit": "2026-11-30T23:25:38Z",
+                "open_issues": 2026,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39595,
+                "stars": 39618,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -1046,7 +1046,7 @@
                 "open_issues": 2,
                 "owner": "oakink",
                 "repo": "OakInk",
-                "stars": 154,
+                "stars": 155,
                 "topics": [
                   "3d-reconstruction",
                   "3d-vision",
@@ -1615,7 +1615,7 @@
                 "open_issues": 48,
                 "owner": "vchoutas",
                 "repo": "expose",
-                "stars": 677,
+                "stars": 676,
                 "topics": [
                   "3d-pose-estimation",
                   "expressive-body-capture",
@@ -2303,7 +2303,7 @@
                 "open_issues": 88,
                 "owner": "vchoutas",
                 "repo": "smplify-x",
-                "stars": 2193,
+                "stars": 2191,
                 "topics": []
               },
               "title": "• Expressive Body Capture: 3D Hands, Face, and Body from a Single Image. [PDF] [Project] [Code] (Oral)",
@@ -2808,7 +2808,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34622,
+                "stars": 34625,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -3650,7 +3650,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:40:10.853Z",
+    "last_updated": "2026-12-01T11:09:30.818Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome work on hand pose estimation/tracking",
@@ -3662,7 +3662,7 @@
       "open_issues": 7,
       "owner": "xinghaochen",
       "repo": "awesome-hand-pose-estimation",
-      "stars": 3424,
+      "stars": 3423,
       "topics": [
         "3d-hand",
         "computer-vision",
